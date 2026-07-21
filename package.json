@@ -1,0 +1,33 @@
+{
+  "name": "blood-bank-desktop",
+  "version": "1.0.0",
+  "description": "Blood Bank Management System Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.bloodbank.app",
+    "win": {
+      "target": "nsis",
+      "icon": "./assets/blood.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png"
+    }
+  },
+  "author": {
+    "name": "Zafor Saadik, Adnan Sami, Abdul Rabbi, Halima Tus Sadia, Ishrat Jahan",
+    "email": "sayhitosaadik@gmail.com, adnan.sami@northsouth.edu, abdulrabbi@northsouth.edu, halima.sadia@northsouth.edu, ishrat.jahan@northsouth.edu"
+  }
+}
